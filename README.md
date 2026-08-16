@@ -1,4 +1,4 @@
-# Chat Screenshot Parser
+# WeChat Screenshot Parser
 
 将微信聊天长截图识别为可审计、可人工修正的结构化 JSONL 数据。
 

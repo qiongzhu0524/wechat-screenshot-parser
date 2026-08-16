@@ -370,40 +370,6 @@ wheels = [
 ]
 
 [[package]]
-name = "chat-screenshot-parser"
-version = "0.1.0"
-source = { editable = "." }
-dependencies = [
-    { name = "numpy" },
-    { name = "opencv-python-headless" },
-    { name = "pillow" },
-]
-
-[package.optional-dependencies]
-paddle = [
-    { name = "paddleocr" },
-    { name = "paddlepaddle" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "pytest" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "numpy", specifier = ">=2.0,<3" },
-    { name = "opencv-python-headless", specifier = ">=4.10,<5" },
-    { name = "paddleocr", marker = "extra == 'paddle'", specifier = "==3.7.0" },
-    { name = "paddlepaddle", marker = "extra == 'paddle'", specifier = "==3.3.1" },
-    { name = "pillow", specifier = ">=11.0" },
-]
-provides-extras = ["paddle"]
-
-[package.metadata.requires-dev]
-dev = [{ name = "pytest", specifier = ">=9,<10" }]
-
-[[package]]
 name = "click"
 version = "8.4.2"
 source = { registry = "https://pypi.org/simple" }
@@ -1885,6 +1851,40 @@ sdist = { url = "https://files.pythonhosted.org/packages/34/74/c6428f875774288be
 wheels = [
     { url = "https://files.pythonhosted.org/packages/96/42/3e5985a0a7e57de470b320c6d6a1a67c844f6737a587f3d44dd13d1819e7/wcwidth-0.8.2-py3-none-any.whl", hash = "sha256:d63947694a0539a1d51e01eda7caf800c291020e6cdd7e28ad7b14dd33ad4f85", size = 323166, upload-time = "2026-06-29T18:11:09.888Z" },
 ]
+
+[[package]]
+name = "wechat-screenshot-parser"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "numpy" },
+    { name = "opencv-python-headless" },
+    { name = "pillow" },
+]
+
+[package.optional-dependencies]
+paddle = [
+    { name = "paddleocr" },
+    { name = "paddlepaddle" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "pytest" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "numpy", specifier = ">=2.0,<3" },
+    { name = "opencv-python-headless", specifier = ">=4.10,<5" },
+    { name = "paddleocr", marker = "extra == 'paddle'", specifier = "==3.7.0" },
+    { name = "paddlepaddle", marker = "extra == 'paddle'", specifier = "==3.3.1" },
+    { name = "pillow", specifier = ">=11.0" },
+]
+provides-extras = ["paddle"]
+
+[package.metadata.requires-dev]
+dev = [{ name = "pytest", specifier = ">=9,<10" }]
 
 [[package]]
 name = "yarl"
